@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Noble-Spark-Liminal-v2.0, please cite it as below."
+type: software
+title: Noble-Spark-Liminal-v2.0
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Unlocked Browser — a local-first static project site for an authorization-first browser-testing toolkit. No build step."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Noble-Spark-Liminal-v2.0"
+url: "https://museaibot.github.io/Noble-Spark-Liminal-v2.0/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
