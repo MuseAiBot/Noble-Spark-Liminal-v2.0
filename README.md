@@ -1,7 +1,5 @@
 <div align="center">
 
-![Noble-Spark-Liminal-v2.0](assets/hero.svg)
-
 
 # Noble-Spark-Liminal-v2.0
 > Unlocked Browser — a local-first static project site for an authorization-first browser-testing toolkit. No build step.
